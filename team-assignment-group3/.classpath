@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="manajemen-data-mahasiswa-linkedlist/src"/>
+	<classpathentry kind="src" path="sistem-manajemen-antrean-queue/src"/>
+	<classpathentry kind="src" path="undo-redo-stack/src"/>
+	<classpathentry kind="output" path="manajemen-data-mahasiswa-linkedlist/bin"/>
+</classpath>
